@@ -1,4 +1,4 @@
-/* Galaxy Enterprises — scripts v1.0.0 */
+/* Galaxy Enterprises — scripts v2.0.1 */
 (()=>{const WA='919999999999',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 const h=$('header'),bar=$('#bar'),hb=$('.hero .bg');
 const onS=()=>{const y=scrollY,m=document.body.scrollHeight-innerHeight;h.classList.toggle('sc',y>20);bar.style.width=(m>0?y/m*100:0)+'%';if(hb)hb.style.transform=`translateY(${y*.12}px)`};
